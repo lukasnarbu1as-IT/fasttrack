@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Palanga - Lietuvos vasaros sostine</title>
+  <meta name="description" content="Palanga - Lietuvos vasaros sostine. Atrask jura, ramybe ir gyvenimo skoni premium kokybes patirtyje.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__overlay"></div>
+    <nav class="nav glass">
+      <div class="brand">Palanga</div>
+      <a href="#about" class="nav__link">Tyrineti</a>
+    </nav>
+
+    <div class="hero__content container reveal">
+      <p class="hero__eyebrow">Lietuvos vasaros sostine</p>
+      <h1>Atrask Palanga</h1>
+      <p class="hero__subtitle">Jura. Ramybe. Gyvenimo skonis.</p>
+      <a class="btn btn--primary" href="#about">Pradeti kelione</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section container">
+      <div class="section__intro reveal">
+        <h2>Apie Palanga</h2>
+        <p>
+          Palanga - tai miestas, kuriame susitinka Baltijos juros gaiva, puodu kvapas ir lengvas atostogu ritmas.
+          Cia kasdienis pasivaiksciojimas tampa patirtimi, o vakaro saulelydis - mazu ritualu.
+        </p>
+      </div>
+
+      <div class="cards cards--about">
+        <article class="card glass reveal">
+          <div class="icon" aria-hidden="true">🌊</div>
+          <h3>Jura</h3>
+          <p>Gaivus Baltijos vejai, platus papludimys ir nepakartojami vakarai prie bangu.</p>
+        </article>
+        <article class="card glass reveal">
+          <div class="icon" aria-hidden="true">🚶</div>
+          <h3>Basanaviciaus gatve</h3>
+          <p>Gyvybinga promenada, muzika, jaukios kavines ir vasaros energija visur aplink.</p>
+        </article>
+        <article class="card glass reveal">
+          <div class="icon" aria-hidden="true">🟡</div>
+          <h3>Gintaras</h3>
+          <p>Lietuvos auksas, istorija ir menas, kuriuos gali pajausti kiekviename zingsnyje.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--places">
+      <div class="container">
+        <div class="section__intro reveal">
+          <h2>Lankytinos vietos</h2>
+          <p>Trys ikoniskos vietos, kurias verta pamatyti kiekvienam atvykusiam i Palanga.</p>
+        </div>
+
+        <div class="cards cards--places">
+          <article class="place-card reveal">
+            <div class="place-card__image place-card__image--pier"></div>
+            <div class="place-card__content">
+              <h3>Palangos tiltas</h3>
+              <p>Populiariausia vieta stebeti saulelydi virs Baltijos juros.</p>
+            </div>
+          </article>
+          <article class="place-card reveal">
+            <div class="place-card__image place-card__image--street"></div>
+            <div class="place-card__content">
+              <h3>Basanaviciaus gatve</h3>
+              <p>Miesto pulsas su renginiais, muzika ir vasaros nuotaika iki velumos.</p>
+            </div>
+          </article>
+          <article class="place-card reveal">
+            <div class="place-card__image place-card__image--amber"></div>
+            <div class="place-card__content">
+              <h3>Gintaro muziejus</h3>
+              <p>Unikali kolekcija ir istorija, atskleidzianti pajurio kulturos lobius.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="mood glass reveal">
+        <h2>Mini nuotaikos testas</h2>
+        <p id="moodText">Spausk mygtuka ir suzinok, ka siandien kuzdasi Palanga.</p>
+        <button id="moodBtn" class="btn btn--secondary">Patikrink nuotaika</button>
+        <p class="mood__count">Paspaudimu skaicius: <span id="clickCount">0</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <h3>Kontaktai</h3>
+        <p>info@palanga.lt</p>
+        <p>+370 600 12345</p>
+      </div>
+      <div>
+        <h3>Sek mus</h3>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

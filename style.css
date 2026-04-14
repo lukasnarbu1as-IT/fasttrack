@@ -1,0 +1,360 @@
+:root {
+  --bg-dark: #071425;
+  --bg-mid: #0f2742;
+  --sand: #e7d6b4;
+  --sand-soft: #f5ead7;
+  --white: #ffffff;
+  --text-soft: #d5deea;
+  --glass-bg: rgba(255, 255, 255, 0.14);
+  --glass-border: rgba(255, 255, 255, 0.27);
+  --shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  color: var(--white);
+  background:
+    radial-gradient(circle at 20% 20%, #163a60 0%, transparent 45%),
+    radial-gradient(circle at 80% 0%, #264f7a 0%, transparent 35%),
+    linear-gradient(150deg, var(--bg-dark), var(--bg-mid));
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+.section {
+  padding: 5rem 0;
+}
+
+.section__intro {
+  max-width: 720px;
+  margin-bottom: 2rem;
+}
+
+.section__intro h2 {
+  margin: 0 0 0.8rem;
+  font-size: clamp(1.8rem, 2.5vw, 2.6rem);
+}
+
+.section__intro p {
+  margin: 0;
+  color: var(--text-soft);
+}
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: grid;
+  align-items: center;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, rgba(7, 20, 37, 0.35), rgba(7, 20, 37, 0.8)),
+    url("https://upload.wikimedia.org/wikipedia/commons/d/d0/Palangos_tiltas_by_Augustas_Didzgalvis.jpg")
+      center/cover no-repeat;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(7, 20, 37, 0.88), rgba(7, 20, 37, 0.2));
+}
+
+.nav {
+  position: absolute;
+  top: 1.2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1120px, 92%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 1.2rem;
+  border-radius: 999px;
+  z-index: 2;
+}
+
+.brand {
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.nav__link {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 500;
+  opacity: 0.9;
+  transition: opacity 0.25s ease;
+}
+
+.nav__link:hover {
+  opacity: 1;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+}
+
+.hero__eyebrow {
+  margin: 0;
+  color: var(--sand-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+h1 {
+  margin: 0.6rem 0 1rem;
+  font-size: clamp(2.4rem, 6vw, 5rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.hero__subtitle {
+  margin: 0 0 1.6rem;
+  color: #f2f6fb;
+  font-size: clamp(1rem, 2.2vw, 1.4rem);
+}
+
+.glass {
+  backdrop-filter: blur(14px);
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.28s ease, box-shadow 0.28s ease, background-color 0.28s ease;
+}
+
+.btn--primary,
+.btn--secondary {
+  padding: 0.88rem 1.4rem;
+}
+
+.btn--primary {
+  color: #11243d;
+  background: linear-gradient(120deg, var(--sand), #f0e2ca);
+}
+
+.btn--secondary {
+  color: #10233b;
+  background: linear-gradient(120deg, #f2e8d6, var(--sand));
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+}
+
+.cards {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.cards--about {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card {
+  border-radius: 1.1rem;
+  padding: 1.4rem;
+  transition: transform 0.28s ease, border-color 0.28s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.card h3 {
+  margin: 0.8rem 0 0.4rem;
+}
+
+.card p {
+  margin: 0;
+  color: var(--text-soft);
+}
+
+.icon {
+  width: 2.2rem;
+  height: 2.2rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(231, 214, 180, 0.2);
+  border: 1px solid rgba(231, 214, 180, 0.45);
+}
+
+.section--places {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0));
+}
+
+.cards--places {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.place-card {
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(6, 20, 37, 0.55);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.place-card:hover {
+  transform: translateY(-7px) scale(1.01);
+  border-color: rgba(255, 255, 255, 0.45);
+  box-shadow: var(--shadow);
+}
+
+.place-card__image {
+  height: 185px;
+  background-size: cover;
+  background-position: center;
+}
+
+.place-card__image--pier {
+  background-image:
+    linear-gradient(to top, rgba(8, 18, 34, 0.65), rgba(8, 18, 34, 0.2)),
+    url("https://www.atviraklaipeda.lt/wp-content/uploads/2025/01/Vizualizacija_Palangos-tiltas.jpg");
+}
+
+.place-card__image--street {
+  background-image:
+    linear-gradient(to top, rgba(8, 18, 34, 0.65), rgba(8, 18, 34, 0.2)),
+    url("https://www.visit-palanga.lt/wp-content/uploads/2022/01/IMG_4655-1024x768.jpg");
+}
+
+.place-card__image--amber {
+  background-image:
+    linear-gradient(to top, rgba(8, 18, 34, 0.65), rgba(8, 18, 34, 0.2)),
+    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80");
+}
+
+.place-card__content {
+  padding: 1rem 1.1rem 1.2rem;
+}
+
+.place-card__content h3 {
+  margin: 0;
+}
+
+.place-card__content p {
+  margin: 0.5rem 0 0;
+  color: var(--text-soft);
+}
+
+.mood {
+  border-radius: 1.3rem;
+  padding: 1.6rem;
+}
+
+.mood h2 {
+  margin-top: 0;
+}
+
+.mood p {
+  color: var(--text-soft);
+}
+
+.mood__count {
+  margin: 0.9rem 0 0;
+}
+
+.footer {
+  padding: 2.4rem 0;
+  background: rgba(3, 10, 19, 0.75);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.footer h3 {
+  margin-top: 0;
+}
+
+.footer p {
+  margin: 0.35rem 0;
+  color: var(--text-soft);
+}
+
+.socials {
+  display: flex;
+  gap: 0.55rem;
+}
+
+.socials a {
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  display: grid;
+  place-items: center;
+  color: var(--white);
+  text-decoration: none;
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.socials a:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.65);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 3.8rem 0;
+  }
+
+  .nav {
+    border-radius: 1rem;
+  }
+
+  .hero {
+    min-height: 92vh;
+  }
+
+  .hero__content {
+    padding-top: 2.8rem;
+  }
+}
